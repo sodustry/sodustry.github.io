@@ -3,17 +3,26 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>思考醸造所 — アイデアを預けて、忘れる</title>
-<meta name="description" content="アイデアを「醸造」して寝かせるファストメモアプリ。熟成した頃に朝レビューで見直し、AIが意外な掛け合わせを提案。無料・インストール不要のPWA。">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'; style-src 'unsafe-inline'; img-src 'self'; frame-src 'self'; connect-src 'none'; base-uri 'self'; form-action 'none'; object-src 'none'">
+<title>思考醸造所 — アイデアを預けて、忘れる。忘れることで育つメモアプリ</title>
+<meta name="description" content="思いつきを一度「醸造所」に預けて、きれいに忘れる。熟成した頃に朝レビューで見直し、AI（Claude）が過去のメモとの意外な掛け合わせを提案。無料・登録不要・インストール不要のPWAメモアプリ。">
 
 <!-- OGP (SNS共有用) -->
 <meta property="og:title" content="思考醸造所 — アイデアを預けて、忘れる">
-<meta property="og:description" content="アイデアを醸造して寝かせるファストメモ。熟成・朝レビュー・AI触媒。無料PWA。">
+<meta property="og:description" content="思いつきを預けて、きれいに忘れる。熟成したアイデアだけが朝レビューで還ってくる。AI触媒つきの無料メモアプリ。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://sodustry.github.io/">
-<meta property="og:image" content="https://sodustry.github.io/brewery/icon-512.png">
-<meta name="twitter:card" content="summary">
-<link rel="icon" href="https://sodustry.github.io/brewery/favicon.png">
+<meta property="og:image" content="https://sodustry.github.io/ogp.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="思考醸造所 — アイデアを預けて、忘れる">
+<meta property="og:site_name" content="思考醸造所">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="思考醸造所 — アイデアを預けて、忘れる">
+<meta name="twitter:description" content="思いつきを預けて、きれいに忘れる。熟成したアイデアだけが朝レビューで還ってくる。AI触媒つきの無料メモアプリ。">
+<meta name="twitter:image" content="https://sodustry.github.io/ogp.png">
+<link rel="icon" href="brewery/favicon.png">
 
 <style>
 *{box-sizing:border-box;margin:0;padding:0;}
@@ -128,10 +137,10 @@ footer a{color:#fff;}
   <div class="bub" style="left:70%;width:34px;height:34px;animation-duration:12s;animation-delay:1.5s;"></div>
   <div class="bub" style="left:86%;width:18px;height:18px;animation-duration:16s;animation-delay:5s;"></div>
 
-  <div class="hero-flask"><img src="https://sodustry.github.io/brewery/icon-192.png" alt="思考醸造所のアイコン"></div>
+  <div class="hero-flask"><img src="brewery/icon-192.png" alt="思考醸造所のアイコン"></div>
   <h1>思考醸造所</h1>
   <p class="sub">アイデアを預けて、忘れる。</p>
-  <p class="desc">思いつきをすぐ形にしなくていい。一度預けて脳に余白をつくり、システムが裏側でじっくり発酵させる。熟成した頃、本当に価値のあるアイデアだけがあなたの元へ還ってくる。</p>
+  <p class="desc">メモが増えるほど、見返さなくなる——。<br>思いつきを一度あずけて脳に余白をつくれば、あとはシステムが裏側でじっくり発酵させる。熟成した頃、本当に価値のあるアイデアだけが、あなたの元へ還ってくる。</p>
   <div class="cta-row">
     <a class="btn btn-primary" href="https://sodustry.github.io/brewery/" target="_blank" rel="noopener">今すぐ使ってみる →</a>
     <a class="btn btn-ghost" href="#install">iPhoneに入れる方法</a>
@@ -209,9 +218,9 @@ footer a{color:#fff;}
     <h2>いま、ここで触れます</h2>
     <div class="phone">
       <div class="notch"></div>
-      <iframe src="https://sodustry.github.io/brewery/" title="思考醸造所 ライブデモ" loading="lazy"></iframe>
+      <iframe src="brewery/" title="思考醸造所 ライブデモ" loading="lazy"></iframe>
     </div>
-    <p class="demo-note">↑ 本物のアプリです。メモを書いて「醸造所に預ける」を押してみてください。<br>（デモのデータはこのブラウザ内にのみ保存されます）</p>
+    <p class="demo-note">↑ これは本物のアプリです。試しにメモを書いて「醸造所に預ける」を押すと、テキストが消える演出を体験できます。<br>（入力したデータはあなたのブラウザ内だけに保存され、外部には送られません）</p>
   </div>
 </section>
 
